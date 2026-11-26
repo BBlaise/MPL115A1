@@ -52,6 +52,7 @@ int main() {
         while (true) {}
     }
 
+    // Use the 12 MHz core clock to create a 1 ms SysTick period.
     SysTick->LOAD = (clock_hz / 1000) - 1;
     SysTick->CTRL = SysTick_CTRL_CLKSOURCE_Msk | SysTick_CTRL_ENABLE_Msk;
 
